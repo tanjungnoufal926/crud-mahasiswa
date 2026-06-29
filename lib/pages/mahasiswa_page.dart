@@ -16,7 +16,7 @@ class _MahasiswaPageState extends State<MahasiswaPage> {
   List mahasiswa = [];
 
   final String apiUrl =
-      "https://script.google.com/macros/s/AKfycbyNvpm7drJhhvysxMA_st5jk3ZwvrD5QlSQMIJNwvW46BFYu6bJdqmThHaEn1J6eTJt/exec";
+      "https://script.google.com/macros/s/AKfycbx4FIrg_eKHgWhqTBvY7em73xxU18Rn-Ri51TsvQ1ZW-uSOIvR3e3rJULFm8GEE-4N_sA/exec";
 
   @override
   void initState() {
